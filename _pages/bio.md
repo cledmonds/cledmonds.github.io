@@ -5,9 +5,12 @@ title: Biography
 description: 
 nav: true
 nav_order: 1
+published: false
 ---
 
-I completed my undergraduate studies from 2012 to 2017 at the University of Queensland, Australia, graduating with First Class Honours and a University Medal from a Bachelor of Engineering (Software) and Bachelor of Science (Mathematics). As part of my degree, I completed a highly commended honours thesis in formal methods and studied abroad at the University of Edinburgh. Between 2017 - 2019, I worked as a Software Engineer in the aerospace industry on advanced prototyping projects. This provided the invaluable opportunity to build my practical development skillset and industry connections before returning to academia for my PhD.
+I'm originally from Brisbane, Australia, and have worked across industry, academia, and not-for-profits. My career began at the University of Queensland in 2012, when I took a first year elective on software engineering and quickly discovered that programming was fun! I graduated in 2017 with a dual degree including a Bachelor of Engineering (Software) and a Bachelor of Science (Mathematics), achieving First Class Honours and a University Medal. I completed an exchange at the University of Edinburgh in my third year, and my honours research thesis was when I first discovered the field of formal verification, combining my interests in mathematics and computer science.
+
+Between 2017 - 2019, I worked as a Software Engineer in the aerospace industry on advanced prototyping projects. This provided the invaluable opportunity to build my practical development skillset and industry connections before returning to academia for my PhD.
 
 In 2019 I was awarded a prestigious [Cambridge Australia Scholarship](https://www.cambridgeaustralia.org.au/) to support this move. At Cambridge, I was privileged to be supervised by Prof. Lawrence C. Paulson, and a member of the [ALEXANDRIA](https://www.cl.cam.ac.uk/~lp15/Grants/Alexandria/) project group team investigating large scale formal proof for the working mathematician. I submitted my thesis in September 2023, and passed my viva with minor corrections in January 2024. As a passionate educator, while at Cambridge, I also aimed to develop my teaching skillset, eventually becoming an Associate Fellow with [AdvanceHE](https://www.advance-he.ac.uk/), and being awarded the [Silvia Breu teaching prize](https://www.queens.cam.ac.uk/life-at-queens/news-and-events/the-silvia-breu-teaching-prize-in-computer-science) in Computer Science at Queens College.
 

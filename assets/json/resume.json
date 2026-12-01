@@ -39,14 +39,13 @@
       "url": "https://www.sheffield.ac.uk/cs",
       "startDate": "2023-10-15",
       "endDate": "2025-10-03",
-      "summary": "Research Associate on the EPSRC COVERT Grant exploring ''Safe and secure COncurrent programming for adVancEd aRchiTectures'' (PI's Prof. John Derrick & Dr. Andrei Popescu), a joint project with the University of Surrey and University of Kent"
+      "summary": "Research Associate on the EPSRC COVERT Grant exploring 'Safe and secure COncurrent programming for adVancEd aRchiTectures' (PI's Prof. John Derrick & Dr. Andrei Popescu), a joint project with the University of Surrey and University of Kent"
     },
     {
       "name": "Boeing | PhantomWorks International",
       "position": "Software Engineer",
       "startDate": "2017-12-01",
-      "endDate": "2019-09-06",
-      "summary": "PhantomWorks in Boeing's international advanced prototyping division. Additionally completed a Systems Engineering course and the Boeing Australia Graduate program, and was a part of the STEM Outreach program."
+      "endDate": "2019-09-06"
     },
     {
       "name": "Boeing | PhantomWorks International",
@@ -71,7 +70,7 @@
       "studyType": "PhD",
       "startDate": "2019-10-01",
       "endDate":"2024-06-04",
-      "summary": "Completed thesis titled 'Formal Combinatorial Structures and Proof Techniques in Isabelle/HOL'. Supervised by Prof. Lawrence C.Paulson, Funded by a Cambridge Australia Scholarship and the Department of Computer Science."
+      "summary": "Completed thesis titled 'Formalising Combinatorial Structures and Proof Techniques in Isabelle/HOL'. Supervised by Prof. Lawrence C. Paulson, Funded by a Cambridge Australia Scholarship and the Cambridge Department of Computer Science and Technology."
     },
     {
       "institution": "University of Queensland",
@@ -80,7 +79,7 @@
       "studyType": "Bachelor (Dual Degree)",
       "startDate": "2012-02-01",
       "endDate": "2017-07-01",
-      "summary": "Achieved first class honours and a University Medal, Class of 2017 Future Leader, UQ EAIT Scholar. Completed a highly commended honours thesis (\"A Model Instantiation of a Rely-Guarantee Algebra\") supervised by Dr Larissa Meinicke and Prof Ian Hayes. Studied abroad for a semester at the University of Edinburgh",
+      "summary": "Achieved first class honours and a University Medal, Class of 2017 Future Leader, UQ EAIT Scholar. Completed a highly commended honours thesis (\"A Model Instantiation of a Rely-Guarantee Algebra\") supervised by Dr Larissa Meinicke and Prof Ian Hayes. Studied abroad for a semester at the University of Edinburgh".,
       "score": "6.75/7 GPA"
     },
     {
@@ -99,7 +98,7 @@
       "url": "https://www.dcsa.darwin.cam.ac.uk/",
       "startDate": "2022-06-01",
       "endDate": "2023-06-01",
-      "summary": "Responsible for leading a group of 23 student volunteers to support the 800-person graduate student community. Previously Sports and Societies officer 2021/22"
+      "summary": "Responsible for leading a group of 23 student volunteers to support the 800-person graduate student community. Previously Sports and Societies officer 2021/22."
     },
     {
       "organization": "Women@CL",
@@ -109,7 +108,7 @@
       "endDate": "2022-07-31"
     },
     {
-      "organization": " Robogals Asia Pacific",
+      "organization": "Robogals Asia Pacific",
       "position": "Regional Executive Officer (REO)",
       "url": "https://robogals.org/locations/asia-pacific-apac/",
       "startDate": "2015-07-01",
@@ -138,7 +137,7 @@
     {
       "title": "Distinguished Paper Award",
       "date": "2024-01",
-      "awarder": "CPP24 (Certified Proofs and Programs)",
+      "awarder": "CPP24 (Certified Programs and Proofs)",
       "url": "https://popl24.sigplan.org/home/CPP-2024#program",
       "summary": "Distinguished papers are awarded to the top 10% of accepted conference papers"
     },
@@ -206,7 +205,7 @@
       "title": "Joan Wickham Memorial Prize",
       "date": "2014",
       "awarder": "University of Queensland - Faculty of Engineering, Architecture and IT",
-      "summary": "Awarded to the top women in engineering (based on GPA) after two years of study."
+      "summary": "Awarded to the top woman in engineering (based on GPA) after two years of study."
     },
     {
       "title": "Robogals Ericsson Scholarship",
@@ -230,7 +229,7 @@
       "title": "ICT Enabling Scholarship",
       "date": "2012",
       "awarder": "University of Queensland",
-      "summary": "Scholarship for those entering an IT-based degree who've achieve academic success in high school."
+      "summary": "Scholarship for those entering an IT-based degree who achieved academic success in high school."
     }
   ],
   "languages": [

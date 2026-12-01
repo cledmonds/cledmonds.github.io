@@ -11,13 +11,13 @@ nav_order: 7
 
 ##### Undergraduate Teaching
 
-In 2026, I'll be a lecturer on the following courses:
+I am currently the unit coordinator and lecturer for two units at UWA:
 - Object Oriented Programming (CITS2005)
-- Computational Thinking with Python (CITS1401)
+- Knowledge Representation (CITS3005)
 
 ##### Honours Projects
 
-If you are a UWA honours student interested in doing a project on formal verification (e.g., verifying something in an interactive proof assistant, or building tooling to support the use of such software), please feel free to get in touch! See the honours course project website for possible projects (more coming soon).
+If you are a UWA honours student interested in doing a project on formal verification (e.g., verifying something in an interactive proof assistant, or building tooling to support the use of such software), please feel free to get in touch! See the honours course project website for possible projects.
 
 ##### PhD 
 
@@ -31,7 +31,7 @@ I was a Teaching Assistant for the following courses:
 - Software Hut (capstone software engineering group project)
 - Logic (also guest lecturer)
 
-##### Cambridge University
+##### University of Cambridge
 
 I supervised (i.e. small group tutoring) for four colleges on a number of different courses:
 - IB Logic and Proof (Lent 2020/2022/2023)
@@ -39,8 +39,6 @@ I supervised (i.e. small group tutoring) for four colleges on a number of differ
 - IA Algorithms (Lent 2021)
 - IA Software and Security Engineering (Easter 2021/2022)
 - IB Semantics (Michaelmas 2021/2022)
-
-I was additionally a secondary supervisor for a summer research internship.
 
 ##### University of Queensland
 
@@ -51,13 +49,13 @@ I was a tutor/demonstrator for three courses:
 
 ##### Research Schools
 
-I was a lecturer at the [Midlands Graduate School](https://www.andreipopescu.uk/MGS_Sheffield/MGS2025.html) in 2025, see the course web page [here](/mgs2025).
+I was a lecturer at the [Midlands Graduate School](https://www.andreipopescu.uk/MGS_Sheffield/MGS2025.html) in 2025. See the course web page [here](/mgs2025).
 
-I was also a lecturer at the [ANU Logic Summer School](https://comp.anu.edu.au/lss/) in December 2025. See the course web page [here](/anulss2025)
+I was also a lecturer at the [ANU Logic Summer School](https://comp.anu.edu.au/lss/) in December 2025. See the course web page [here](/anulss2025).
 
 ### Teaching Qualifications and Awards
 
-I'm an Associate Fellow with AdvanceHE (awarded in 2022). I'm happy to provide my teaching portfolio on request. In the same year, I was delighted to be awarded the [Silvia Breu Teaching Prize](https://www.queens.cam.ac.uk/life-at-queens/news-and-events/the-silvia-breu-teaching-prize-in-computer-science) for best Computer Science Supervisor at Queens College, thanks to nominations by my fantastic students.
+I'm an Associate Fellow of AdvanceHE (awarded in 2022). I'm happy to provide my teaching portfolio on request. In the same year, I was delighted to be awarded the [Silvia Breu Teaching Prize](https://www.queens.cam.ac.uk/life-at-queens/news-and-events/the-silvia-breu-teaching-prize-in-computer-science) for best Computer Science Supervisor at Queens' College, thanks to nominations by my fantastic students.
 
 ### Outreach
 

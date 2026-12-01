@@ -6,7 +6,7 @@ description: ANU LSS 2025 Course Page
 nav: false
 ---
 
-This is the course page for the 2025 ANU Logic Summer School course on *Proof Engineering for Program Logics in Isabelle/HOL*. This course will be part of the second week of lectures from the 8th to the 12th of December. For more information on the school, see the official [ANU LSS website](https://comp.anu.edu.au/lss/).
+This is the course page for the 2025 ANU Logic Summer School course on *Proof Engineering for Program Logics in Isabelle/HOL*. This course was part of the second week of lectures from the 8th to the 12th of December. For more information on the school, see the official [ANU LSS website](https://comp.anu.edu.au/lss/).
 
 ## Course Summary
 
@@ -35,9 +35,9 @@ The course materials are available below. Feedback is welcome.
 | --- | --------------- | ---------------- | ------------|
 | Monday | <a href="../assets/pdf/lecture1_anu_lss.pdf"> Lecture 1</a> | <a href="../assets/code/lecture1_anu_lss.zip"> Isabelle 1 Zip</a>  | See Lecture 2 |
 | Tuesday | <a href="../assets/pdf/lecture2_anu_lss.pdf"> Lecture 2</a> | <a href="../assets/code/lecture2_anu_lss.zip"> Isabelle 2 Zip</a> | <a href="../assets/code/lecture2_sol_anu_lss.zip"> Isabelle 2 Sol Zip</a> |
-| Wednesday | <a href="../assets/pdf/lecture3_anu_lss.pdf"> Lecture 3</a> | <a href="../assets/code/lecture3_anu_lss.zip"> Isabelle 3 Zip</a>  |  <a href="../assets/code/lecture3_anu_lss.zip"> Isabelle 3 Sol Zip</a> |
-| Thursday | <a href="../assets/pdf/lecture4_anu_lss.pdf"> Lecture 4</a> | <a href="../assets/code/lecture4_anu_lss.zip"> Isabelle 4 Zip</a> | <a href="../assets/code/lecture4_anu_lss.zip"> Isabelle 4 Sol Zip</a> |
-| Friday | <a href="../assets/pdf/lecture5_anu_lss.pdf"> Lecture 5</a> | <a href="../assets/code/lecture5_anu_lss.zip"> Isabelle 5 Zip</a> | <a href="../assets/code/lecture5_anu_lss.zip"> Isabelle 5 Sol Zip</a> |
+| Wednesday | <a href="../assets/pdf/lecture3_anu_lss.pdf"> Lecture 3</a> | <a href="../assets/code/lecture3_anu_lss.zip"> Isabelle 3 Zip</a>  |  <a href="../assets/code/lecture3_sol_anu_lss.zip"> Isabelle 3 Sol Zip</a> |
+| Thursday | <a href="../assets/pdf/lecture4_anu_lss.pdf"> Lecture 4</a> | <a href="../assets/code/lecture4_anu_lss.zip"> Isabelle 4 Zip</a> | <a href="../assets/code/lecture4_sol_anu_lss.zip"> Isabelle 4 Sol Zip</a> |
+| Friday | <a href="../assets/pdf/lecture5_anu_lss.pdf"> Lecture 5</a> | <a href="../assets/code/lecture5_anu_lss.zip"> Isabelle 5 Zip</a> | <a href="../assets/code/lecture5_sol_anu_lss.zip"> Isabelle 5 Sol Zip</a> |
 
 ## Other Useful Resources
 
@@ -46,5 +46,4 @@ For more information on Isabelle/detail on different features, see:
 - For program verification, consider Nipkow and Klein's [Concrete Semantics](http://concrete-semantics.org/) book
 - For history, interesting notes, and more detailed examples, the [Machine Logic blog](https://lawrencecpaulson.github.io/) by Larry Paulson may prove interesting.
 - For more on induction and coinduction, with Isabelle/HOL examples, see Andrei Popescu's excellent [course notes](https://www.andreipopescu.uk/MGS2021/ISA_course.html).
-- For more on modular proofs and using locales in Isabelle, 
-I explore this further in materials from my [MGS 2025 course](/mgs2025).
+- For more on modular proofs and using locales in Isabelle, see the materials from my [MGS 2025 course](/mgs2025).

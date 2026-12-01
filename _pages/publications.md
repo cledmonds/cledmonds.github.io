@@ -8,7 +8,7 @@ nav: true
 nav_order: 3
 ---
 
-My publications are listed in reverse chronological order below. They are categorised via <a href="#pubs">peer-reviewed publications</a>, <a href="#workshops">Workshop papers</a>, <a href="#afp"> Isabelle AFP Entries</a> (i.e. Archive of Formal Proofs), and <a href="#theses">Theses</a>.
+My publications are listed in reverse chronological order below. They are categorised via <a href="#pubs">Peer-reviewed Publications</a>, <a href="#workshops">Workshop Papers</a>, <a href="#afp"> Isabelle AFP Entries</a> (i.e. Archive of Formal Proofs), and <a href="#theses">Theses</a>.
 
 <!-- _pages/publications.md -->
 
