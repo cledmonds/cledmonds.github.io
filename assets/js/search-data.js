@@ -112,8 +112,8 @@ ninja.data = [{
           section: "News",},{id: "news-i-ve-joined-the-journal-of-automated-reasoning-editorial-board",
           title: 'I’ve joined the Journal of Automated Reasoning Editorial Board.',
           description: "",
-          section: "News",},{id: "news-i-joined-in-as-a-tutor-at-the-girls-programming-network-perth-10-year-anniversary-workshop-today-what-a-fantastic-initiative-with-over-100-girls-attending-on-the-day-and-an-amazing-group-of-volunteers-making-it-all-happen",
-          title: 'I joined in as a tutor at the Girls’ Programming Network Perth 10...',
+          section: "News",},{id: "news-i-participated-in-the-girls-programming-network-perth-10-year-anniversary-workshop-today-as-a-tutor-what-a-fantastic-initiative-with-over-100-girls-attending-on-the-day-and-an-amazing-group-of-volunteers-making-it-all-happen",
+          title: 'I participated in the Girls’ Programming Network Perth 10 year anniversary workshop today...',
           description: "",
           section: "News",},{
         id: 'social-bluesky',
