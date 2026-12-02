@@ -115,6 +115,9 @@ ninja.data = [{
           section: "News",},{id: "news-i-participated-in-the-girls-programming-network-perth-10-year-anniversary-workshop-today-as-a-tutor-what-a-fantastic-initiative-with-over-100-girls-attending-on-the-day-and-an-amazing-group-of-volunteers-making-it-all-happen",
           title: 'I participated in the Girls’ Programming Network Perth 10 year anniversary workshop today...',
           description: "",
+          section: "News",},{id: "news-i-m-incredibly-excited-to-have-been-selected-for-the-2027-28-cohort-of-science-and-technology-australia-s-superstars-of-stem-program-announced-today-by-the-assistant-minister-for-science-technology-and-the-digital-economy-see-the-official-press-release-here",
+          title: 'I’m incredibly excited to have been selected for the 2027-28 cohort of Science...',
+          description: "",
           section: "News",},{
         id: 'social-bluesky',
         title: 'Bluesky',
