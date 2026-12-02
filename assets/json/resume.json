@@ -134,6 +134,12 @@
   ],
   
   "awards": [
+    { "title": "2027-28 Superstar of STEM",
+      "date": "2027-01",
+      "awarder": "Science and Technology Australia",
+      "url": "https://scienceandtechnologyaustralia.org.au/what-we-do/superstars-of-stem/meet-the-superstars-of-stem/",
+      "summary": "An Australia-wide program that selects 60 STEM professionals to be role-models in STEM via a 2 year training program in media and science communication, and extensive networking opportunities."
+    },
     {
       "title": "Distinguished Paper Award",
       "date": "2024-01",
